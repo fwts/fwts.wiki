@@ -40,7 +40,7 @@ sudo apt-get install fwts
 
 ## Documentation
 
-* [FWTS Reference](https://wiki.ubuntu.com/FirmwareTestSuite/Reference)
+* [FWTS Reference](Reference) - Complete reference guide for all FWTS tests and options
 
 ## Firmware Test Suite Live Image (fwts-live)
 
