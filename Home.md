@@ -74,4 +74,4 @@ sudo su
 
 ### Release Process
 
-* [Release Schedule / Cadence / Versioning](https://wiki.ubuntu.com/FirmwareTestSuite/FirmwareTestSuiteReleaseCadence)
+* [Release Schedule / Cadence / Versioning](Release-Process)
