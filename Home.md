@@ -70,7 +70,7 @@ sudo su
 ### Bug Reporting & Tracking
 
 * [How to report a bug to fwts team](Reporting-Bugs)
-* [FWTS Bug Prefix Guideline](https://wiki.ubuntu.com/FirmwareTestSuite/FirmwareTestSuiteBugPrefix)
+* [FWTS Bug Prefix Guideline](Bug-Prefix-Guideline)
 
 ### Release Process
 
