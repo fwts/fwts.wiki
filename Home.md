@@ -20,9 +20,9 @@ Firmware Test Suite (FWTS) is a test suite that performs sanity checks on firmwa
 The latest version is **26.01.00**, which can be downloaded at:
 * [GitHub Release](https://github.com/fwts/fwts/archive/refs/tags/V26.01.00.tar.gz)
 * [Ubuntu Server](http://fwts.ubuntu.com/release/fwts-V26.01.00.tar.gz)
-* Release notes: [26.01.00 Release Notes](Release-Notes-26.01.00)
+* Release notes: [26.01.00 Release Notes](https://github.com/fwts/fwts/releases/tag/V26.01.00)
 
-Past releases can be downloaded from [http://fwts.ubuntu.com/release/](http://fwts.ubuntu.com/release/), and their release notes can be found on the [Release Notes](Release-Notes) page.
+Past releases can be downloaded from [http://fwts.ubuntu.com/release/](http://fwts.ubuntu.com/release/), and their release notes can be found on the [GitHub Releases](https://github.com/fwts/fwts/releases) page.
 
 ### PPA
 
