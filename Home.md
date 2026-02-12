@@ -46,7 +46,7 @@ sudo apt-get install fwts
 
 fwts-live is a bootable USB image that will automatically boot and run the Firmware Test Suite on both legacy BIOS as well as native UEFI Firmware. The test results are stored on the USB device and can be analysed on the fly or later on another computer.
 
-For more details, please visit the [FirmwareTestSuiteLive](https://wiki.ubuntu.com/FirmwareTestSuite/FirmwareTestSuiteLive) page.
+For more details, please visit the [fwts-live wiki](https://github.com/fwts/fwts-live/wiki) page.
 
 ## Snap for FWTS
 
